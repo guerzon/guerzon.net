@@ -8,9 +8,7 @@ tags:
   - 389 Directory Server
 ---
 
-This is the first part of a series where I will share how I set up my local LDAP server that I use in my homelab, mainly for security testing.
-
-In this part, I will cover the installation of a standalone replica.
+In this post, I will share how I set up [389 DS](https://www.port389.org/), my local LDAP server that I use in my homelab mainly for security testing.
 
 ## Lab setup
 
