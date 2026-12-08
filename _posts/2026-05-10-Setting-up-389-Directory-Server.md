@@ -1,6 +1,6 @@
 ---
 title: "Setting up 389 Directory Server"
-date: 2026-12-08
+date: 2026-05-10
 layout: single
 tags:
   - LDAP
@@ -617,4 +617,4 @@ This setup installs a 389 Directory Server instance, creates a private lab CA, a
 
 On `generic` LDAP client, SSSD resolves identities and group membership from LDAP, while PAM and the `empresarios` access filter control SSH login. The test with Alicia and Roberto shows both parts of that flow: authentication validates a password, and account authorization determines whether the user can log in.
 
-*Originally published 10-05-2026, reworked and republished 08-12-2026.*
+*Originally published 10-05-2026, reworked 08-12-2026.*
