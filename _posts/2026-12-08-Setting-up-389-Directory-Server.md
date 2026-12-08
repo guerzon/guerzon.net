@@ -8,8 +8,6 @@ tags:
   - 389 Directory Server
 ---
 
-*Originally published 10-05-2026, reworked and republished 08-12-2026.*
-
 In this post, I set up [389 Directory Server](https://www.port389.org/) for an LDAP homelab. The server hosts identities and groups, then an SSSD client uses LDAP for SSH login and access control.
 
 ## Lab setup
@@ -618,3 +616,5 @@ As we see in the error, the authentication succeeds (ssh `auth` PAM module) but 
 This setup installs a 389 Directory Server instance, creates a private lab CA, and replaces the default server certificate with one for `ldap.guerzon.net`. It also creates POSIX users and groups, enables the `memberOf` plugin, and configures a read-only bind account for clients.
 
 On `generic` LDAP client, SSSD resolves identities and group membership from LDAP, while PAM and the `empresarios` access filter control SSH login. The test with Alicia and Roberto shows both parts of that flow: authentication validates a password, and account authorization determines whether the user can log in.
+
+*Originally published 10-05-2026, reworked and republished 08-12-2026.*
