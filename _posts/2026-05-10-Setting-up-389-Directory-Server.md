@@ -32,12 +32,9 @@ echo "172.16.13.212 generic" | sudo tee -a /etc/hosts
 
 Normally, 389-ds is installed either as part of [FreeIPA](https://www.freeipa.org/) or via a layered product called [Red Hat Directory Server](https://www.redhat.com/en/technologies/cloud-computing/directory-server), which requires a separate purchase.
 
-Right now, we're installing 389-ds as a standalone tool. The package we need will be coming from EPEL. The first two commands enable the matching CodeReady Builder repository and add EPEL, which provides dependencies and `389-ds-base`.
+Right now, we're installing 389-ds as a standalone tool.
 
 ```bash
-sudo subscription-manager repos --enable codeready-builder-for-rhel-10-$(arch)-rpms
-sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
-
 sudo dnf install -y 389-ds-base
 ```
 
